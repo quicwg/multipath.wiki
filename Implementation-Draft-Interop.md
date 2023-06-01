@@ -18,7 +18,7 @@
 |--------------------|:---:|------------------------|
 |Handshake | H | The handshake completes with successful negotiation of enable_multipath transport parameter (both ends indicate 0x01) |
 |Path Validation | V | Client sends PATH_CHALLENGE frame to open a new path and server replies with PATH_RESPONSE |
-|Send data | S | Stream data (of one of more streams) is send on all paths; ACK_MP frames are sent and processed |
+|Send data | D | Stream data (of one of more streams) is send on all paths; ACK_MP frames are sent and processed |
 |Path Close | C | Client closes a path with PATH_ABANDON frame |
 
 
