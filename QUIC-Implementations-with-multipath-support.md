@@ -18,3 +18,13 @@ QUIC implementation with multipath extension based on [aioquic](https://github.c
 - **Protocol IDs:**
 - **transport parameter:**
 - **Public server:**
+
+
+### [xquic](https://github.com/alibaba/xquic/tree/beta/multipath-ietf-draft-01)
+
+QUIC implementation by Alibaba. Note that multipath is implemented in separate branch. 
+
+- **Language:** c
+- **Protocol IDs:**
+- **transport parameter:**
+- **Public server:**
