@@ -1,6 +1,6 @@
 ## Parameters and version
 
-* QUIC Version draft-34 (vn=**0x1**)
+* QUIC Version 1 (vn=**0x1**)
 
 * HTTP 3 (ALPN=**h3**)
 
