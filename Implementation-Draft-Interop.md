@@ -12,6 +12,8 @@
 
 * List of implementations [here](https://github.com/quicwg/multipath/wiki/QUIC-Implementations-with-multipath-support)
 
+* Google sheet with results is [here](https://docs.google.com/spreadsheets/d/1nM2FSMTgTr3scwUuHsjojCJr4ztHq7BF44l9CiGJgH8/edit?usp=sharing)
+
 ## Core Features Tested
 
 |Feature | code | details  |
