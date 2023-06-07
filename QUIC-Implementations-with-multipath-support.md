@@ -46,3 +46,23 @@ A small(ish) implementation of QUIC in C, to explore the protocol and the API, f
 - **Language:** C
 - **Public server:** test.privateoctopus.com:4433 (server log accessible at https://test.privateoctopus.com/). Use port 4434 to test retries.
 - **Vulnerability reporting:** https://github.com/private-octopus/picoquic/security/policy
+
+### Rask 
+
+Rask is an Ericsson-internal multipath QUIC implementation. It has an open design for research and experimentation; for instance it has an API that allows the application to implement its own scheduler without changing the stack. It is intended to have good performance (with, e.g., zero copy) and to be used both as a native stack as well as in network simulators. It is completely event driven and does not do any internal time keeping or network I/O.
+
+- **Language:** Rust
+
+- **Contact:** Michael Eriksson [<michael.eriksson@ericsson.com>](mailto:michael.eriksson@ericsson.com)
+
+- **Public server:** tnm002.verkstad.net:30000
+
+- **Transport parameter:** 0x0f739bbc1b666d04 from draft-ietf-quic-multipath-04
+
+- **Services:** HTTP/0.9 with ALPN "hq-interop"
+
+- **Supported HTTP requests:**
+    GET / -- Returns a text message that describes the supported requests
+    GET /{n} or GET /hex/{n} -- Returns {n} bytes of an ASCII stream with increasing 4-digit hex values
+    POST /discard -- Discards all received data
+    POST /echo -- Returns all received data
