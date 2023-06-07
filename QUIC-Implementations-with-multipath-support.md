@@ -70,3 +70,12 @@ Rask is an Ericsson-internal multipath QUIC implementation. It has an open desig
    POST /discard -- Discards all received data
 
    POST /echo -- Returns all received data
+
+
+### AppleQUIC
+
+AppleQUIC is a client and server implementation, currently testing MPQUIC client.
+
+- **Language:** C, Objective-C, Swift
+- **Transport Parameter:** 0xbabf
+- **Public server:** None
