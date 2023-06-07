@@ -53,7 +53,7 @@ Rask is an Ericsson-internal multipath QUIC implementation. It has an open desig
 
 - **Language:** Rust
 
-- **Contact:** Michael Eriksson [<michael.eriksson@ericsson.com>](mailto:michael.eriksson@ericsson.com)
+- **Contact:** Michael Eriksson [<michael.eriksson@ericsson.com>](mailto:michael.eriksson@ericsson.com), Marcus Ihlar [<marcus.ihlar@ericsson.com>](mailto:marcus.ihlar@ericsson.com)
 
 - **Public server:** tnm002.verkstad.net:30000
 
