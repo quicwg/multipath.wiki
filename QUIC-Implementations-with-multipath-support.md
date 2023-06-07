@@ -62,7 +62,11 @@ Rask is an Ericsson-internal multipath QUIC implementation. It has an open desig
 - **Services:** HTTP/0.9 with ALPN "hq-interop"
 
 - **Supported HTTP requests:**
-    GET / -- Returns a text message that describes the supported requests
-    GET /{n} or GET /hex/{n} -- Returns {n} bytes of an ASCII stream with increasing 4-digit hex values
-    POST /discard -- Discards all received data
-    POST /echo -- Returns all received data
+    
+   GET / -- Returns a text message that describes the supported requests
+   
+   GET /{n} or GET /hex/{n} -- Returns {n} bytes of an ASCII stream with increasing 4-digit hex values
+   
+   POST /discard -- Discards all received data
+
+   POST /echo -- Returns all received data
