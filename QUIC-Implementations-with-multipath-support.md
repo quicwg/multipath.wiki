@@ -16,7 +16,10 @@ QUIC implementation with multipath extension based on [aioquic](https://github.c
 
 - **Language:** Python
 - **transport parameter:** 0f739bbc1b666d04 (PATH_ABANDON and PATH_STATUS not implemented; no support of CID changes)
-- **Public server:**
+- **features:** HVDA, PATH_ABANDON frames (C) can be processed but are not handled conform with MP-QUIC draft.
+- **Public server:** ip: 129.192.82.58 port: 4433
+- **services:** HTTP/0.9 with ALPN "hq-interop" (also everything regarding H3 that was possible before)
+- **requests:** GET/{n} - returns n bytes
 
 
 ### [quiche](https://github.com/cloudflare/quiche/pull/1310)
@@ -38,6 +41,7 @@ Note that multipath is implemented in separate branch.
 - **Language:** C
 - **transport parameter:**
 - **Public server:**
+- **Alternative test server by Ericsson:** 129.192.83.242, port 4431
 
 ### [picoquic](https://github.com/private-octopus/picoquic)
 
