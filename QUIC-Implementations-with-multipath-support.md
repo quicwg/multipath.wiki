@@ -37,15 +37,15 @@ Currently work-in-progress as a PR, [fork available](https://github.com/qdeconin
 
 XQUIC Library released by Alibaba is a cross-platform implementation of IETF QUIC and HTTP/3 protocol. Currently, MPQUIC (based on draft-ietf-quic-multipath-04) is supported in the main branch of XQUIC.
 
-- Language: C
-- Github repo: https://github.com/alibaba/xquic
-- Public server: 
+- **Language:** C
+- **Github repo:** https://github.com/alibaba/xquic
+- **Public server:** 
     - IP: 59.82.120.200
     - Port: 18001
-- Features: HDVACS
-- Transport parameter: 0x0f739bbc1b666d04 from draft-ietf-quic-multipath-04
-- ALPN: h3 (HTTP3), hq-interop (HTTP 0.9)
-- Supported HTTP requests:
+- **Features:** HDVACS
+- **Transport parameter:** 0x0f739bbc1b666d04 from draft-ietf-quic-multipath-04
+- **ALPN:** h3 (HTTP3), hq-interop (HTTP 0.9)
+- **Supported HTTP requests:**
     - GET /{n} : Get {n} bytes. All octets are set to 'D'.
 
 - **Alternative test server by Ericsson:** 129.192.83.242, port 4431
