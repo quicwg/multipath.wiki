@@ -32,6 +32,7 @@ Currently work-in-progress as a PR, [fork available](https://github.com/qdeconin
 - **Transport parameter:** 0x0f739bbc1b666d04 from draft-ietf-quic-multipath-04, 0x0f739bbc1b666d05 from draft-ietf-quic-multipath-05
 - **Features:** HDVCSA
 - **Public server:** interop.multipath-quic.org:8530
+- **Contact:** Quentin De Coninck [<quentin.deconinck@uclouvain.be>](mailto:quentin.deconinck@uclouvain.be)
 - **ALPN:** h3 (HTTP3), hq-interop (HTTP 0.9)
 - **Supported HTTP requests:**
     - GET /{x} : Get the {x} file, where {x} can be {CODEOWNERS, 20MB, 100MB, 400MB, 800MB}.
