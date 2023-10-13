@@ -39,7 +39,7 @@ Currently work-in-progress as a PR, [fork available](https://github.com/qdeconin
 
 
 
-### [xquic](https://github.com/alibaba/xquic/tree/beta/multipath-ietf-draft-01)
+### [xquic](https://github.com/alibaba/xquic)
 
 XQUIC Library released by Alibaba is a cross-platform implementation of IETF QUIC and HTTP/3 protocol. Currently, MPQUIC (based on draft-ietf-quic-multipath-04) is supported in the main branch of XQUIC.
 
@@ -49,7 +49,7 @@ XQUIC Library released by Alibaba is a cross-platform implementation of IETF QUI
     - IP: 59.82.120.200
     - Port: 18001
 - **Features:** HDVACS
-- **Transport parameter:** 0x0f739bbc1b666d04 from draft-ietf-quic-multipath-04
+- **Transport parameter:** 0x0f739bbc1b666d04 from draft-ietf-quic-multipath-04, 0x0f739bbc1b666d05 from draft-ietf-quic-multipath-05
 - **ALPN:** h3 (HTTP3), hq-interop (HTTP 0.9)
 - **Supported HTTP requests:**
     - GET /{n} : Get {n} bytes. All octets are set to 'D'.
