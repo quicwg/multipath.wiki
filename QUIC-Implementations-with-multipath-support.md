@@ -41,7 +41,7 @@ Currently work-in-progress as a PR, [fork available](https://github.com/qdeconin
 
 ### [xquic](https://github.com/alibaba/xquic)
 
-XQUIC Library released by Alibaba is a cross-platform implementation of IETF QUIC and HTTP/3 protocol. Currently, MPQUIC (based on draft-ietf-quic-multipath-04) is supported in the main branch of XQUIC.
+XQUIC Library released by Alibaba is a cross-platform implementation of IETF QUIC and HTTP/3 protocol. Currently, MPQUIC is supported in the main branch of XQUIC.
 
 - **Language:** C
 - **Github repo:** https://github.com/alibaba/xquic
