@@ -48,6 +48,7 @@ XQUIC Library released by Alibaba is a cross-platform implementation of IETF QUI
 - **Public server:** (support both 05 and 06, negotiate by transport parameter)
     - IP: 59.82.120.200
     - Port: 18001
+    - Host: test.xquic.com
 - **Features:** HDVACS
 - **Transport parameter:** 0x0f739bbc1b666d06 from draft-ietf-quic-multipath-06, 0x0f739bbc1b666d05 from draft-ietf-quic-multipath-05
 - **ALPN:** h3 (HTTP3), hq-interop (HTTP 0.9)
