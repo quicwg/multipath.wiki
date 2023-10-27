@@ -29,7 +29,7 @@ quiche is an implementation of the QUIC transport protocol as specified by the I
 Currently work-in-progress as a PR, [fork available](https://github.com/qdeconinck/quiche/tree/multipath).
 
 - **Language:** Rust
-- **Transport parameter:** 0x0f739bbc1b666d04 from draft-ietf-quic-multipath-04, 0x0f739bbc1b666d05 from draft-ietf-quic-multipath-05
+- **Transport parameter:** 0x0f739bbc1b666d06 from draft-ietf-quic-multipath-06
 - **Features:** HDVCSA
 - **Public server:** interop.multipath-quic.org:8530
 - **Contact:** Quentin De Coninck [<quentin.deconinck@uclouvain.be>](mailto:quentin.deconinck@uclouvain.be)
