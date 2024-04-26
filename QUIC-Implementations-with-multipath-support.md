@@ -17,7 +17,7 @@ QUIC implementation with multipath extension based on [aioquic](https://github.c
 - **Language:** Python
 - **transport parameter:** 0f739bbc1b666d04 (PATH_ABANDON and PATH_STATUS not implemented; no support of CID changes)
 - **features:** HVDA, PATH_ABANDON frames (C) can be processed but are not handled conform with MP-QUIC draft.
-- **Public server:** ip: 129.192.82.58 port: 4433
+- **Public server:** ip: *server not running currently*
 - **services:** HTTP/0.9 with ALPN "hq-interop" (also everything regarding H3 that was possible before)
 - **requests:** GET/{n} - returns n bytes
 
@@ -75,7 +75,7 @@ Rask is an Ericsson-internal multipath QUIC implementation. It has an open desig
 
 - **Public server:** tnm002.verkstad.net:30000
 
-- **Transport parameter:** 0x0f739bbc1b666d06 from draft-ietf-quic-multipath-06 (as of 2023-11-06) (all new frames supported) 
+- **Transport parameter:** 0x0f739bbc1b666d07 from draft-ietf-quic-multipath-07 (as of 2024-04-25)
 
 - **Services:** HTTP/0.9 with ALPN "hq-interop"
 
