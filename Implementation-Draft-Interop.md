@@ -30,7 +30,8 @@
 |Feature | code | details  |
 |--------------------|:---:|------------------------|
 |CID change| I | A server offers new CIDs to a client in advance. Upon some events, the client starts using a new server CID on one path |
-|Path status| S | Client sends PATH_STATUS frame |
+|Path status| S | Client sends PATH_STANDBY and PATH_AVAILABLE frames |
 |Key Update | U | One endpoint updates keys and sends at least one packet with the new key on all active paths|
 |Multipath ACK | A | One endpoint sends data and the other endpoints sends ACK (randomly) on all path independent of where data is received |
 |CID retirement| R | One endpoint send an RETIRE_CONNECTION_ID for an active path |
+|Migration| M | Change CID and 4-tuple e.g. port on an existing path |
