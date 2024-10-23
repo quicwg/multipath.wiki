@@ -75,7 +75,7 @@ Rask is an Ericsson-internal multipath QUIC implementation. It has an open desig
 
 - **Public server:** tnm002.verkstad.net:30000
 
-- **Transport parameter:** 0x0f739bbc1b666d07 from draft-ietf-quic-multipath-07 (as of 2024-04-25)
+- **Transport parameter:** 0x0f739bbc1b666d11 from draft-ietf-quic-multipath-11 (as of 2024-10-23); draft-09/10 server is available at port 30001
 
 - **Services:** HTTP/0.9 with ALPN "hq-interop"
 
