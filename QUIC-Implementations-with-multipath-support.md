@@ -15,10 +15,10 @@ The following stacks implement the IETF QUIC with Multipath support.
 QUIC implementation with multipath extension based on [aioquic](https://github.com/aiortc/aioquic) (using Python and asyncio).
 
 - **Language:** Python
-- **transport parameter:** 0f739bbc1b666d04 (PATH_ABANDON and PATH_STATUS not implemented; no support of CID changes)
-- **features:** HVDA, PATH_ABANDON frames (C) can be processed but are not handled conform with MP-QUIC draft.
+- **transport parameter:** 0f739bbc1b666d11, 0f739bbc1b666d10 on port 4435
+- **features:** HVDCISUAR, PATH_BLOCKED can be received only but not action
 - **Public server:** ip: *server not running currently*
-- **services:** HTTP/0.9 with ALPN "hq-interop" (also everything regarding H3 that was possible before)
+- **services:** HTTP/0.9 with ALPN "hq-interop"
 - **requests:** GET/{n} - returns n bytes
 
 
