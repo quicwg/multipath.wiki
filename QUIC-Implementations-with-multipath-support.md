@@ -16,7 +16,7 @@ QUIC implementation with multipath extension based on [aioquic](https://github.c
 
 - **Language:** Python
 - **transport parameter:** 0x0f739bbc1b666d0c on port 4433
-- **features:** HVDCISUAR, PATH_BLOCKED can be received only but not action
+- **features:** HVDCISUAR, PATH_BLOCKED can be received only but no action
 - **Public server:** ip: IP: 129.192.71.103
 - **services:** HTTP/0.9 with ALPN "hq-interop"
 - **requests:** GET/{n} - returns n bytes
