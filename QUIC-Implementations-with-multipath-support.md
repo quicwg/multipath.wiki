@@ -15,10 +15,9 @@ The following stacks implement the IETF QUIC with Multipath support.
 QUIC implementation with multipath extension based on [aioquic](https://github.com/aiortc/aioquic) (using Python and asyncio).
 
 - **Language:** Python
-- **transport parameter:** 0f739bbc1b666d11 on port 4433, 0f739bbc1b666d09 on port 4435
+- **transport parameter:** 0x0f739bbc1b666d0c on port 4433
 - **features:** HVDCISUAR, PATH_BLOCKED can be received only but not action
 - **Public server:** ip: IP: 129.192.71.103
-- **Port:** 4433
 - **services:** HTTP/0.9 with ALPN "hq-interop"
 - **requests:** GET/{n} - returns n bytes
 
